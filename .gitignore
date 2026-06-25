@@ -1,0 +1,17 @@
+# build artifacts
+dist/
+*.skill
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# the refactor working dir, when running the skills locally
+.refactor/
+
+# private / local-only analysis (e.g. audits run against other repos) — never published
+private/
+
+# os
+.DS_Store

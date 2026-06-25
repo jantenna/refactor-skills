@@ -1,0 +1,29 @@
+{
+  "name": "refactor-skills",
+  "displayName": "Refactor Skills",
+  "description": "Map-driven, ledger-based refactoring system: build an architecture map of a codebase, audit one seam at a time into a persistent ledger, apply approved consolidations under a frozen public contract gated on tests, and score refactors with a coupling-aware benchmark.",
+  "version": "0.2.0",
+  "owner": "jantenna",
+  "skills": [
+    {
+      "name": "refactor-map",
+      "path": "refactor-map",
+      "description": "Build/refresh a two-tier architecture map (seam + coupling graph) of a codebase. Run first on any large or cross-linked repo."
+    },
+    {
+      "name": "refactor-audit",
+      "path": "refactor-audit",
+      "description": "Audit one seam against the map; append ranked, report-only consolidation proposals to the ledger. Never edits code."
+    },
+    {
+      "name": "refactor-apply",
+      "path": "refactor-apply",
+      "description": "Execute one approved ledger item under a frozen public contract, gated on tests passing unchanged; update ledger and map."
+    },
+    {
+      "name": "refactor-bench",
+      "path": "refactor-bench",
+      "description": "Score a refactor: reward LOC removed, penalize coupling increase and surviving shims, hard-fail on contract/test breakage."
+    }
+  ]
+}
